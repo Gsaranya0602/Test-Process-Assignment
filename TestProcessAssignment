@@ -1,0 +1,41 @@
+
+Deliverables:
+Deliverables are the outputs produced during testing to ensure quality, traceability, and proper communication.
+
+1. Before Testing
+Test Strategy:
+Test Strategy is a high-level document that defines the overall approach to testing in a project.
+Test plan: 
+Test plan is a roadmap that explains what to test, how to test, when to test, and who will test.
+RTM (Requirement Traceability Matrix):
+RTM ensures that all requirements are covered by test cases
+Test Case:
+A Test Case is a set of steps used to verify a specific functionality.
+Test script :  Test script is used to execute test cases automatically
+Test data:  Test Data is the input values used to execute test cases.
+Test environment setup: 
+it defines the hardware and software configuration required to execute test cases.
+
+2.During Testing
+
+Daily Status Report: 
+It provides updates on testing progress, defects, and issuesA report shared daily to track testing progress.
+Defect report:
+Defect report contains detailed information about bugs including steps, severity, and status
+Test Execution Report:
+Shows the status of test case execution.
+Code Coverage Report:
+Code coverage report shows the percentage of code executed during testing.
+
+3.After Testing:
+Test Summary Report:
+Test summary report provides a high-level view of testing results and software quality.
+
+Defect Analysis Report:
+Defect analysis report helps identify root causes and improve the testing process.
+UAT (User Acceptance Testing) Results:
+UAT results confirm whether the application meets business requirements from the user perspective.
+Release Notes:
+Release notes provide details about new features, fixes, and known issues in the release
+Test Closure Report:
+Test closure report summarizes the entire testing process and confirms completion.
